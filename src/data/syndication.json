@@ -1,13 +1,13 @@
 {
   "$schema": "./syndication.schema.json",
-  "generatedAt": "2026-12-05T20:16:11.372Z",
+  "generatedAt": "2026-12-06T20:17:10.140Z",
   "itemCount": 9,
   "sources": {
     "youtube-foxpoetry": {
       "status": "ok",
       "platform": "youtube",
       "itemCount": 9,
-      "lastSuccessAt": "2026-12-05T20:16:11.371Z",
+      "lastSuccessAt": "2026-12-06T20:17:10.140Z",
       "message": null
     }
   },
